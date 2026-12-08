@@ -2,10 +2,10 @@
 
 ## Current snapshot
 
-As of 2026-12-08, the structured catalog contains 2,530 records from the four established reference sources plus curated vendor-documented commands and original prompt templates.
+As of 2026-12-08, the structured catalog contains 2,621 records from the four established reference sources plus curated vendor-documented commands and original prompt templates.
 
 The catalog includes:
-- 668 records typed as vendor-documented in this snapshot.
+- 744 records typed as vendor-documented in this snapshot.
 - 1,417 community shortcut records.
 - 347 prompt vocabulary records.
 - 24 reusable prompt templates.
