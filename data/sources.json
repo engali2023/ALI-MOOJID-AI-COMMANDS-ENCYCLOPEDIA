@@ -2,36 +2,111 @@
   "title": "ALI MOOJID AI COMMANDS ENCYCLOPEDIA",
   "author": "فكرة المهندس علي موجد عباس",
   "generated_at": "2026-12-08",
-  "methodology": "A provenance-preserving multi-class catalog. Vendor-native commands, CLI commands, input syntax, UI actions, community macros, custom shortcuts, aliases, prompt vocabulary and reusable prompt templates are separate classes. Official status requires a vendor documentation source or a documented vendor command surface. Availability depends on product, surface, version and prerequisites. Duplicate strings are retained when context differs. Codex TUI entries are checked against OpenAI-maintained source implementation; desktop composer claims are kept unverified until directly documented for that surface.",
+  "methodology": "A provenance-preserving, bilingual, multi-class catalog. Each record is scoped to a product and surface. Official status requires a direct vendor documentation or vendor-maintained implementation reference; community claims remain unverified. Prompt vocabulary and reusable templates are not executable product commands. Counts are recalculated from entries on every validation; lexical duplicates are retained when context or provenance differs.",
   "counts": {
     "gpt_slash_prompts": 988,
     "custom_ai_slash_prompts": 763,
     "slash_command_atlas": 547,
-    "raw_imported": 2687,
-    "unique_command_tokens": 1829,
-    "repeated_token_occurrences": 858,
     "prompt_almanac_dictionary_declared": 87,
     "prompt_almanac_imported": 87,
-    "prompt_templates": 24,
-    "prompt_terms": 347,
-    "official_vendor_entries": 764,
-    "gemini_cli_official": 107,
-    "copilot_app_official": 49,
-    "codex_desktop_official": 15,
-    "codex_tui_official": 64,
-    "codex_cli_official": 25,
-    "codex_desktop_unverified": 15,
+    "raw_imported": 2913,
+    "total_records": 2913,
+    "unique_command_tokens": 1972,
+    "repeated_token_occurrences": 941,
+    "official_vendor_entries": 987,
     "official_claims_unverified": 125,
-    "community_entries": 1417,
-    "new_curated_records": 66
+    "community_entries": 1418,
+    "prompt_term_entries": 347,
+    "prompt_template_entries": 24,
+    "ui_entries": 3,
+    "alias_entries": 9,
+    "custom_entries": 0,
+    "entries_with_arabic": 2913,
+    "entries_missing_arabic": 0,
+    "entries_with_english": 2913,
+    "entries_missing_english": 0,
+    "taxonomy_class_counts": {
+      "alias": 9,
+      "cli-command": 52,
+      "cli-flag": 24,
+      "community-shortcut": 1417,
+      "input-syntax": 34,
+      "keyboard-shortcut": 31,
+      "prompt-template": 24,
+      "prompt-term": 347,
+      "slash-command": 862,
+      "ui-action": 3,
+      "unverified-claim": 110
+    },
+    "type_counts": {
+      "alias": 9,
+      "community": 1418,
+      "official": 987,
+      "official-claimed": 125,
+      "prompt-template": 24,
+      "prompt-term": 347,
+      "ui": 3
+    },
+    "platform_counts": {
+      "ChatGPT / Claude / Universal (requires definition or skill)": 763,
+      "ChatGPT / OpenAI (as categorized by source)": 988,
+      "Claude Code": 262,
+      "GitHub Copilot": 190,
+      "GitHub Copilot CLI": 164,
+      "Google Gemini CLI": 107,
+      "OpenAI Codex": 232,
+      "Universal / Cross-platform": 24,
+      "Universal prompt language": 87,
+      "Visual Studio Code": 85,
+      "Visual Studio Code / GitHub Copilot": 11
+    },
+    "source_counts": {
+      "AI Commands Dictionary — Prompt Almanac": 87,
+      "AI features in VS Code cheat sheet": 31,
+      "ALI MOOJID Editorial Prompt Library": 24,
+      "Claude Code in the cloud and command documentation": 11,
+      "Custom AI Slash Prompts": 763,
+      "GPT Slash Prompts": 988,
+      "GitHub Copilot CLI command reference": 164,
+      "GitHub Copilot app slash commands": 1,
+      "Google Gemini CLI CLI reference": 7,
+      "Google Gemini CLI command reference": 98,
+      "Google Gemini CLI official documentation": 2,
+      "OpenAI Codex CLI slash command implementation": 22,
+      "OpenAI Codex developer commands": 36,
+      "OpenAI Codex official documentation": 67,
+      "Slash Command Atlas": 547,
+      "VS Code AI features cheat sheet": 65
+    }
   },
   "sources": [
     {
-      "name": "GPT Slash Prompts",
-      "count": 988,
-      "url": "https://github.com/Cris0338/GPT-Slash-Prompts/blob/main/EN/01-chatgpt-output.md",
-      "kind": "community repository",
+      "name": "AI Commands Dictionary — Prompt Almanac",
+      "count": 87,
+      "url": "https://promptalmanac.com/academy/ai-commands-dictionary/",
+      "kind": "prompt vocabulary; not software commands",
       "status": "Source provenance preserved per entry; check individual record verification and version"
+    },
+    {
+      "name": "AI features in VS Code cheat sheet",
+      "count": 31,
+      "url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "kind": "official vendor documentation",
+      "status": "Record count is calculated from the current catalog; check individual entry evidence and version."
+    },
+    {
+      "name": "ALI MOOJID Editorial Prompt Library",
+      "count": 24,
+      "url": "https://github.com/engali2023/ALI-MOOJID-AI-COMMANDS-ENCYCLOPEDIA",
+      "kind": "Original editorial template",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
+    },
+    {
+      "name": "Claude Code in the cloud and command documentation",
+      "count": 11,
+      "url": "https://code.claude.com/docs/en/how-claude-code-works",
+      "kind": "official vendor documentation",
+      "status": "Record count is calculated from the current catalog; check individual entry evidence and version."
     },
     {
       "name": "Custom AI Slash Prompts",
@@ -41,23 +116,23 @@
       "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
-      "name": "Slash Command Atlas",
-      "count": 547,
-      "url": "https://github.com/codylindley/slash-command-atlas/blob/main/data/commands.json",
-      "kind": "multi-surface command atlas with vendor references",
+      "name": "GPT Slash Prompts",
+      "count": 988,
+      "url": "https://github.com/Cris0338/GPT-Slash-Prompts/blob/main/EN/01-chatgpt-output.md",
+      "kind": "community repository",
       "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
-      "name": "AI Commands Dictionary — Prompt Almanac",
-      "count": 87,
-      "url": "https://promptalmanac.com/academy/ai-commands-dictionary/",
-      "kind": "prompt vocabulary; not software commands",
-      "status": "Source provenance preserved per entry; check individual record verification and version"
+      "name": "GitHub Copilot CLI command reference",
+      "count": 164,
+      "url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "kind": "official vendor documentation",
+      "status": "Checked 2026-12-08; commands scoped to named product surface"
     },
     {
-      "name": "Google Gemini CLI command reference",
-      "count": 98,
-      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md",
+      "name": "GitHub Copilot app slash commands",
+      "count": 1,
+      "url": "https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands",
       "kind": "official vendor documentation",
       "status": "Source provenance preserved per entry; check individual record verification and version"
     },
@@ -69,31 +144,10 @@
       "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
-      "name": "GitHub Copilot app slash commands",
-      "count": 1,
-      "url": "https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands",
+      "name": "Google Gemini CLI command reference",
+      "count": 98,
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md",
       "kind": "official vendor documentation",
-      "status": "Source provenance preserved per entry; check individual record verification and version"
-    },
-    {
-      "name": "OpenAI Codex developer commands",
-      "count": 36,
-      "url": "https://learn.chatgpt.com/docs/developer-commands",
-      "kind": "unverified surface claim",
-      "status": "Source provenance preserved per entry; check individual record verification and version"
-    },
-    {
-      "name": "ALI MOOJID Editorial Prompt Library",
-      "count": 24,
-      "url": "https://github.com/engali2023/ALI-MOOJID-AI-COMMANDS-ENCYCLOPEDIA",
-      "kind": "Original editorial template",
-      "status": "Source provenance preserved per entry; check individual record verification and version"
-    },
-    {
-      "name": "OpenAI Codex official documentation",
-      "count": 67,
-      "url": "https://learn.chatgpt.com/docs/developer-commands",
-      "kind": "vendor-maintained documentation",
       "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
@@ -111,49 +165,41 @@
       "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
-      "name": "GitHub Copilot CLI command reference",
-      "count": 30,
-      "url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
-      "kind": "official vendor documentation",
-      "status": "Checked 2026-12-08; commands scoped to named product surface"
+      "name": "OpenAI Codex developer commands",
+      "count": 36,
+      "url": "https://learn.chatgpt.com/docs/developer-commands",
+      "kind": "unverified surface claim",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
-      "name": "Visual Studio Code AI chat and customization documentation",
-      "count": 8,
-      "url": "https://code.visualstudio.com/docs/chat/chat-overview",
-      "kind": "official vendor documentation",
-      "status": "Checked 2026-12-08; commands scoped to named product surface"
+      "name": "OpenAI Codex official documentation",
+      "count": 67,
+      "url": "https://learn.chatgpt.com/docs/developer-commands",
+      "kind": "vendor-maintained documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
+    },
+    {
+      "name": "Slash Command Atlas",
+      "count": 547,
+      "url": "https://github.com/codylindley/slash-command-atlas/blob/main/data/commands.json",
+      "kind": "multi-surface command atlas with vendor references",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "VS Code AI features cheat sheet",
-      "count": 6,
+      "count": 65,
       "url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
-      "kind": "official vendor documentation",
-      "status": "Checked 2026-12-08; commands scoped to named product surface"
-    },
-    {
-      "name": "VS Code prompt files documentation",
-      "count": 1,
-      "url": "https://code.visualstudio.com/docs/agent-customization/prompt-files",
-      "kind": "official vendor documentation",
-      "status": "Checked 2026-12-08; commands scoped to named product surface"
-    },
-    {
-      "name": "Claude Code official documentation",
-      "count": 0,
-      "url": "https://code.claude.com/docs/en/overview",
       "kind": "official vendor documentation",
       "status": "Checked 2026-12-08; commands scoped to named product surface"
     }
   ],
   "limitations": [
-    "Coverage is extensive but not globally exhaustive; no authoritative worldwide registry exists for every AI product, private workspace command, plugin, or community macro.",
-    "Official commands are tied to a specific product surface and documentation snapshot; re-check the live command picker and vendor docs before use.",
-    "Community macros and custom shortcuts may require user-created configuration, custom GPTs, skills, extensions, or prompt routers; they are not automatically recognized by every model.",
-    "Prompt terms are individual instruction words or operators, not complete prompt templates.",
-    "Prompt templates are reusable copy-ready instructions with placeholders; they are editorial examples, not built-in commands.",
-    "Keyboard shortcuts, UI actions, CLI flags and shell syntax must be distinguished from slash commands.",
-    "Arabic descriptions are available for newly curated entries and the Prompt Almanac vocabulary; many imported community records preserve original English descriptions and need a later translation pass.",
-    "Duplicate strings are retained when product, surface, prerequisites, aliases or behavior differ. Unique counts are lexical, case-insensitive counts, not semantic deduplication."
+    "Coverage is extensive but cannot be globally exhaustive: private workspaces, staged rollouts, regional availability, account entitlements, extensions and custom configurations vary.",
+    "Official status applies only to the exact product surface documented by the attached vendor reference; it does not imply universal availability.",
+    "Community shortcuts are conventions or prompt macros. They require the relevant model, custom instruction, skill, extension or prompt router and are not automatically executable.",
+    "Prompt terms are individual vocabulary items or operators, not complete commands. Prompt templates are reusable editorial instructions, not native product features.",
+    "Lexical duplicate counts are not semantic duplicate counts. Records are retained when platform, surface, version, provenance, prerequisites or behavior differ.",
+    "Arabic and English descriptions exist for every current record; some imported descriptions preserve English technical phrases inside Arabic explanatory text.",
+    "Some legacy records do not yet have examples, Arabic category labels or structured availability notes. These are tracked as enrichment work rather than filled with invented details."
   ]
 }
