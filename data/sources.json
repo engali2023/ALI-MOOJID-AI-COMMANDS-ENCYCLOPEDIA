@@ -7,17 +7,19 @@
     "gpt_slash_prompts": 988,
     "custom_ai_slash_prompts": 763,
     "slash_command_atlas": 547,
-    "raw_imported": 2530,
-    "unique_command_tokens": 1773,
-    "repeated_token_occurrences": 757,
+    "raw_imported": 2599,
+    "unique_command_tokens": 1806,
+    "repeated_token_occurrences": 793,
     "prompt_almanac_dictionary_declared": 87,
     "prompt_almanac_imported": 87,
     "prompt_templates": 24,
     "prompt_terms": 347,
-    "official_vendor_entries": 668,
-    "gemini_cli_official": 105,
+    "official_vendor_entries": 737,
+    "gemini_cli_official": 107,
     "copilot_app_official": 49,
-    "codex_desktop_official": 15
+    "codex_desktop_official": 15,
+    "codex_tui_official": 42,
+    "codex_cli_official": 25
   },
   "sources": [
     {
@@ -63,13 +65,6 @@
       "status": "Curated from Google-maintained CLI reference; checked 2026-12-08"
     },
     {
-      "name": "OpenAI Codex developer commands",
-      "count": 15,
-      "url": "https://learn.chatgpt.com/docs/developer-commands",
-      "kind": "Official Codex desktop/app composer commands",
-      "status": "Curated from OpenAI developer commands reference; checked 2026-12-08"
-    },
-    {
       "name": "GitHub Copilot app slash commands",
       "count": 49,
       "url": "https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands",
@@ -82,6 +77,13 @@
       "url": "https://github.com/engali2023/ALI-MOOJID-AI-COMMANDS-ENCYCLOPEDIA",
       "kind": "Original reusable prompt templates; not native commands",
       "status": "Editorially authored; placeholders require user input"
+    },
+    {
+      "name": "OpenAI Codex — Developer commands",
+      "count": 189,
+      "url": "https://learn.chatgpt.com/docs/developer-commands",
+      "kind": "Official Codex TUI slash commands and CLI subcommands",
+      "status": "Curated from OpenAI-maintained developer command reference; checked 2026-12-08"
     }
   ],
   "limitations": [
