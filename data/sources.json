@@ -2,16 +2,16 @@
   "title": "ALI MOOJID AI COMMANDS ENCYCLOPEDIA",
   "author": "فكرة المهندس علي موجد عباس",
   "generated_at": "2026-12-08",
-  "methodology": "Imported source records are retained with provenance. Duplicate command tokens are not deleted because the same token can mean different things across products or surfaces. Token uniqueness is a case-insensitive lexical count, not semantic equivalence.",
+  "methodology": "Imported source records are retained with provenance. Duplicate command tokens are not deleted because the same token can mean different things across products or surfaces. Token uniqueness is a case-insensitive lexical count, not semantic equivalence. Prompt Almanac's 87 prompt words are included as a separate prompt-vocabulary class; they are not software commands.",
   "counts": {
     "gpt_slash_prompts": 988,
     "custom_ai_slash_prompts": 763,
     "slash_command_atlas": 547,
-    "raw_imported": 2298,
-    "unique_command_tokens": 1582,
+    "raw_imported": 2385,
+    "unique_command_tokens": 1669,
     "repeated_token_occurrences": 716,
     "prompt_almanac_dictionary_declared": 87,
-    "prompt_almanac_imported": 0
+    "prompt_almanac_imported": 87
   },
   "sources": [
     {
@@ -40,7 +40,7 @@
       "count": 87,
       "url": "https://promptalmanac.com/academy/ai-commands-dictionary/",
       "kind": "Prompt words and general instruction vocabulary, not all software commands",
-      "status": "Reference recorded; individual 87 terms not imported because the page content was not retrievable in this session. Excluded from totals."
+      "status": "Imported 87 prompt-word entries from the alphabetical index and Part A categories"
     }
   ],
   "limitations": [
