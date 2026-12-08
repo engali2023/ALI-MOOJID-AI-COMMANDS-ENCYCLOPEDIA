@@ -14,84 +14,100 @@
     "prompt_almanac_imported": 87,
     "prompt_templates": 24,
     "prompt_terms": 347,
-    "official_vendor_entries": 744,
+    "official_vendor_entries": 698,
     "gemini_cli_official": 107,
     "copilot_app_official": 49,
     "codex_desktop_official": 15,
     "codex_tui_official": 64,
     "codex_cli_official": 25,
-    "codex_desktop_unverified": 15
+    "codex_desktop_unverified": 15,
+    "official_claims_unverified": 125,
+    "community_entries": 1417
   },
   "sources": [
     {
       "name": "GPT Slash Prompts",
       "count": 988,
-      "url": "https://github.com/Cris0338/GPT-Slash-Prompts",
-      "kind": "Community macros, aliases, UI/menu labels, claimed native commands and image keywords",
-      "status": "Imported from all 11 English topic files"
+      "url": "https://github.com/Cris0338/GPT-Slash-Prompts/blob/main/EN/01-chatgpt-output.md",
+      "kind": "community repository",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "Custom AI Slash Prompts",
       "count": 763,
-      "url": "https://github.com/MuhammadHamidRaza/custom-ai-slash-prompts",
-      "kind": "Community-created custom prompt shortcuts",
-      "status": "Imported from original source README"
+      "url": "https://github.com/MuhammadHamidRaza/custom-ai-slash-prompts/blob/main/universal-ai-skill-router/source/README.original.md",
+      "kind": "community repository",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "Slash Command Atlas",
       "count": 547,
-      "url": "https://github.com/codylindley/slash-command-atlas",
-      "kind": "Surface-specific commands for GitHub Copilot, Claude Code and OpenAI Codex",
-      "status": "Imported from machine-readable data/commands.json"
+      "url": "https://github.com/codylindley/slash-command-atlas/blob/main/data/commands.json",
+      "kind": "multi-surface command atlas with vendor references",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "AI Commands Dictionary — Prompt Almanac",
       "count": 87,
       "url": "https://promptalmanac.com/academy/ai-commands-dictionary/",
-      "kind": "Prompt words and general instruction vocabulary, not all software commands",
-      "status": "Imported 87 prompt-word entries from the alphabetical index and Part A categories"
+      "kind": "prompt vocabulary; not software commands",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "Google Gemini CLI command reference",
       "count": 98,
       "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md",
-      "kind": "Official slash commands and input syntax",
-      "status": "Curated from Google-maintained command reference; checked 2026-12-08"
+      "kind": "official vendor documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "Google Gemini CLI CLI reference",
       "count": 7,
       "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/cli-reference.md",
-      "kind": "Official terminal commands and CLI usage",
-      "status": "Curated from Google-maintained CLI reference; checked 2026-12-08"
+      "kind": "official vendor documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "GitHub Copilot app slash commands",
       "count": 1,
       "url": "https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands",
-      "kind": "Official GitHub Copilot app slash commands",
-      "status": "Curated from GitHub documentation; checked 2026-12-08"
+      "kind": "official vendor documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
+    },
+    {
+      "name": "OpenAI Codex developer commands",
+      "count": 15,
+      "url": "https://learn.chatgpt.com/docs/developer-commands",
+      "kind": "unverified surface claim",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "ALI MOOJID Editorial Prompt Library",
       "count": 24,
       "url": "https://github.com/engali2023/ALI-MOOJID-AI-COMMANDS-ENCYCLOPEDIA",
-      "kind": "Original reusable prompt templates; not native commands",
-      "status": "Editorially authored; placeholders require user input"
+      "kind": "Original editorial template",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
-      "name": "OpenAI Codex — Developer commands",
-      "count": 0,
+      "name": "OpenAI Codex official documentation",
+      "count": 67,
       "url": "https://learn.chatgpt.com/docs/developer-commands",
-      "kind": "Official Codex TUI slash commands and CLI subcommands",
-      "status": "Curated from OpenAI-maintained developer command reference; checked 2026-12-08"
+      "kind": "vendor-maintained documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
+    },
+    {
+      "name": "Google Gemini CLI official documentation",
+      "count": 2,
+      "url": "https://learn.chatgpt.com/docs/developer-commands",
+      "kind": "vendor-maintained documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     },
     {
       "name": "OpenAI Codex CLI slash command implementation",
       "count": 22,
       "url": "https://github.com/openai/codex/blob/main/codex-rs/tui/src/slash_command.rs",
-      "kind": "OpenAI-maintained source code enumerating Codex TUI slash commands",
-      "status": "Cross-checked with the Codex developer command reference; debug/build-gated commands marked"
+      "kind": "OpenAI-maintained source code and developer documentation",
+      "status": "Source provenance preserved per entry; check individual record verification and version"
     }
   ],
   "limitations": [
