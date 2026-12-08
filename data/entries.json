@@ -8,22 +8,22 @@
       "gpt_slash_prompts": 988,
       "custom_ai_slash_prompts": 763,
       "slash_command_atlas": 547,
-      "raw_imported": 2687,
-      "unique_command_tokens": 1829,
-      "repeated_token_occurrences": 858,
+      "raw_imported": 2785,
+      "unique_command_tokens": 1887,
+      "repeated_token_occurrences": 898,
       "prompt_almanac_dictionary_declared": 87,
       "prompt_almanac_imported": 87,
       "prompt_templates": 24,
       "prompt_terms": 347,
-      "official_vendor_entries": 764,
+      "official_vendor_entries": 859,
       "gemini_cli_official": 107,
       "copilot_app_official": 49,
       "codex_desktop_official": 15,
       "codex_tui_official": 64,
       "codex_cli_official": 25,
       "codex_desktop_unverified": 15,
-      "official_claims_unverified": 125,
-      "community_entries": 1417
+      "official_claims_unverified": 127,
+      "community_entries": 1418
     },
     "sources": [
       {
@@ -50256,8 +50256,8 @@
       "arguments": "",
       "platform": "GitHub Copilot CLI",
       "surface": "Interactive CLI",
-      "type": "official",
-      "command_class": "slash-command",
+      "type": "official-claimed",
+      "command_class": "unverified-claim",
       "description_en": "Challenge an approach using adversarial reasoning.",
       "description_ar": "يختبر الفكرة بتحليل نقدي مضاد لكشف نقاط الضعف.",
       "detail_en": "",
@@ -50270,14 +50270,11 @@
       ],
       "source_name": "GitHub Copilot CLI command reference",
       "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
-      "official_docs": [
-        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
-      ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "Not found in the current GitHub Copilot CLI slash-command reference checked 2026-12-08; retained as an unverified claim only.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
-      "availability_notes": "Treat the result as critique, not proof."
+      "availability_notes": "Do not assume this is a native Copilot CLI command."
     },
     {
       "id": "curated-2642",
@@ -50406,8 +50403,8 @@
       "arguments": "",
       "platform": "GitHub Copilot CLI",
       "surface": "Interactive CLI",
-      "type": "official",
-      "command_class": "slash-command",
+      "type": "official-claimed",
+      "command_class": "unverified-claim",
       "description_en": "Open a terminal panel and optionally run a command.",
       "description_ar": "يفتح لوحة طرفية ويمكن تمرير أمر لتشغيله.",
       "detail_en": "",
@@ -50420,29 +50417,26 @@
       ],
       "source_name": "GitHub Copilot CLI command reference",
       "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
-      "official_docs": [
-        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
-      ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "Not found in the current GitHub Copilot CLI slash-command reference checked 2026-12-08; retained as an unverified claim only.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
-      "availability_notes": "Command execution follows permissions and sandbox."
+      "availability_notes": "Do not assume this is a native Copilot CLI command."
     },
     {
       "id": "curated-2647",
-      "command": "/sandbox on|off",
+      "command": "/sandbox [config|status|policy|enable|disable]",
       "aliases": [],
       "arguments": "",
       "platform": "GitHub Copilot CLI",
       "surface": "Interactive CLI",
       "type": "official",
       "command_class": "slash-command",
-      "description_en": "Enable or disable local sandboxing in supported sessions.",
-      "description_ar": "يفعل أو يعطل العزل المحلي في الجلسات المدعومة.",
+      "description_en": "Manage sandbox restrictions for filesystem and network access, inspect policy, or enable/disable sandboxing.",
+      "description_ar": "يدير قيود العزل على الوصول إلى الملفات والشبكة، ويفحص السياسة أو يفعل/يعطل العزل.",
       "detail_en": "",
       "category": "Security",
-      "requires": "Not available for every cloud or remote session.",
+      "requires": "Some operations are policy-controlled; organizations may prevent disabling sandboxing.",
       "flags": [],
       "example": "/sandbox on|off",
       "examples": [
@@ -50454,7 +50448,7 @@
         "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
       ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "Confirmed against the current GitHub Copilot CLI command reference checked 2026-12-08.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
       "availability_notes": "Not available for every cloud or remote session."
@@ -50491,18 +50485,18 @@
     },
     {
       "id": "curated-2649",
-      "command": "/restart-session",
+      "command": "/restart",
       "aliases": [],
       "arguments": "",
       "platform": "GitHub Copilot CLI",
       "surface": "Interactive CLI",
       "type": "official",
       "command_class": "slash-command",
-      "description_en": "Restart the current session while preserving its history.",
-      "description_ar": "يعيد تشغيل الجلسة الحالية مع الاحتفاظ بسجلها.",
+      "description_en": "Restart the CLI while restoring live sessions when supported.",
+      "description_ar": "يعيد تشغيل CLI مع استعادة الجلسات النشطة عند توفر الدعم.",
       "detail_en": "",
       "category": "Session lifecycle",
-      "requires": "Requires an active session.",
+      "requires": "May depend on the installed version's ability to restore multiple sessions.",
       "flags": [],
       "example": "/restart-session",
       "examples": [
@@ -50514,7 +50508,7 @@
         "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
       ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "Confirmed against the current GitHub Copilot CLI command reference checked 2026-12-08.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
       "availability_notes": "Requires an active session."
@@ -51240,66 +51234,6 @@
       "availability_notes": "Availability depends on Copilot harness."
     },
     {
-      "id": "curated-2674",
-      "command": "/plugin",
-      "aliases": [],
-      "arguments": "",
-      "platform": "Visual Studio Code / GitHub Copilot",
-      "surface": "Copilot Chat (Copilot harness)",
-      "type": "official",
-      "command_class": "slash-command",
-      "description_en": "Manage agent plugins in supported Copilot sessions.",
-      "description_ar": "يدير إضافات الوكلاء في جلسات Copilot المدعومة.",
-      "detail_en": "",
-      "category": "Plugins",
-      "requires": "Subcommands depend on runtime and trust policy.",
-      "flags": [],
-      "example": "/plugin",
-      "examples": [
-        "/plugin"
-      ],
-      "source_name": "Visual Studio Code AI chat and customization documentation",
-      "source_url": "https://code.visualstudio.com/docs/chat/chat-overview",
-      "official_docs": [
-        "https://code.visualstudio.com/docs/chat/chat-overview"
-      ],
-      "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
-      "version": "2026-12-08",
-      "checked_at": "2026-12-08",
-      "availability_notes": "Subcommands depend on runtime and trust policy."
-    },
-    {
-      "id": "curated-2675",
-      "command": "/mcp",
-      "aliases": [],
-      "arguments": "",
-      "platform": "Visual Studio Code / GitHub Copilot",
-      "surface": "Copilot Chat (Copilot harness)",
-      "type": "official",
-      "command_class": "slash-command",
-      "description_en": "Inspect and manage MCP servers in supported sessions.",
-      "description_ar": "يفحص خوادم MCP ويديرها في الجلسات المدعومة.",
-      "detail_en": "",
-      "category": "Integrations",
-      "requires": "Examples include show, enable and disable.",
-      "flags": [],
-      "example": "/mcp",
-      "examples": [
-        "/mcp"
-      ],
-      "source_name": "Visual Studio Code AI chat and customization documentation",
-      "source_url": "https://code.visualstudio.com/docs/chat/chat-overview",
-      "official_docs": [
-        "https://code.visualstudio.com/docs/chat/chat-overview"
-      ],
-      "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
-      "version": "2026-12-08",
-      "checked_at": "2026-12-08",
-      "availability_notes": "Examples include show, enable and disable."
-    },
-    {
       "id": "curated-2676",
       "command": "/skills",
       "aliases": [],
@@ -51330,46 +51264,16 @@
       "availability_notes": "For example, `/skills info <name>`."
     },
     {
-      "id": "curated-2677",
-      "command": "!<shell-command>",
-      "aliases": [],
-      "arguments": "",
-      "platform": "Visual Studio Code / GitHub Copilot",
-      "surface": "Copilot Chat (Copilot harness)",
-      "type": "official",
-      "command_class": "input-syntax",
-      "description_en": "Run a terminal command directly from chat in supported harness sessions.",
-      "description_ar": "يشغل أمراً طرفياً مباشرة من المحادثة في بيئات التشغيل المدعومة.",
-      "detail_en": "",
-      "category": "Terminal",
-      "requires": "Must be first character; not available in all harnesses.",
-      "flags": [],
-      "example": "!<shell-command>",
-      "examples": [
-        "!<shell-command>"
-      ],
-      "source_name": "Visual Studio Code AI chat and customization documentation",
-      "source_url": "https://code.visualstudio.com/docs/chat/chat-overview",
-      "official_docs": [
-        "https://code.visualstudio.com/docs/chat/chat-overview"
-      ],
-      "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
-      "version": "2026-12-08",
-      "checked_at": "2026-12-08",
-      "availability_notes": "Must be first character; not available in all harnesses."
-    },
-    {
       "id": "curated-2678",
-      "command": "#file",
+      "command": "#<file|folder|symbol>",
       "aliases": [],
       "arguments": "",
       "platform": "Visual Studio Code / GitHub Copilot",
       "surface": "Copilot Chat (Copilot harness)",
       "type": "official",
       "command_class": "input-syntax",
-      "description_en": "Reference a file as explicit prompt context.",
-      "description_ar": "يشير إلى ملف لإضافته إلى سياق الطلب.",
+      "description_en": "Type # followed by a file, folder, or symbol name to attach it as chat context.",
+      "description_ar": "اكتب # ثم اسم ملف أو مجلد أو رمز لإضافته إلى سياق المحادثة.",
       "detail_en": "",
       "category": "Context",
       "requires": "Choose a file from the context picker.",
@@ -51381,10 +51285,10 @@
       "source_name": "Visual Studio Code AI chat and customization documentation",
       "source_url": "https://code.visualstudio.com/docs/chat/chat-overview",
       "official_docs": [
-        "https://code.visualstudio.com/docs/chat/chat-overview"
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
       ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "Confirmed against VS Code AI features cheat sheet checked 2026-12-08.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
       "availability_notes": "Choose a file from the context picker."
@@ -51396,8 +51300,8 @@
       "arguments": "",
       "platform": "Visual Studio Code / GitHub Copilot",
       "surface": "Copilot Chat (Copilot harness)",
-      "type": "official",
-      "command_class": "input-syntax",
+      "type": "community",
+      "command_class": "community-shortcut",
       "description_en": "Reference the codebase as prompt context.",
       "description_ar": "يحدد قاعدة الشيفرة كسياق للطلب.",
       "detail_en": "",
@@ -51410,26 +51314,23 @@
       ],
       "source_name": "Visual Studio Code AI chat and customization documentation",
       "source_url": "https://code.visualstudio.com/docs/chat/chat-overview",
-      "official_docs": [
-        "https://code.visualstudio.com/docs/chat/chat-overview"
-      ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "A commonly circulated context shortcut; not listed as the canonical VS Code file-reference syntax in the vendor cheat sheet checked 2026-12-08.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
       "availability_notes": "Depends on context provider."
     },
     {
       "id": "curated-2680",
-      "command": "#terminalSelection",
+      "command": "#read/terminalSelection",
       "aliases": [],
       "arguments": "",
       "platform": "Visual Studio Code / GitHub Copilot",
       "surface": "Copilot Chat (Copilot harness)",
       "type": "official",
-      "command_class": "input-syntax",
-      "description_en": "Reference selected terminal output as prompt context.",
-      "description_ar": "يضيف النص المحدد من مخرجات الطرفية إلى سياق الطلب.",
+      "command_class": "ui-action",
+      "description_en": "Reference the built-in tool that reads the current terminal selection.",
+      "description_ar": "يشير إلى الأداة المدمجة التي تقرأ النص المحدد حالياً في الطرفية.",
       "detail_en": "",
       "category": "Context",
       "requires": "Requires supported context provider.",
@@ -51441,10 +51342,10 @@
       "source_name": "Visual Studio Code AI chat and customization documentation",
       "source_url": "https://code.visualstudio.com/docs/chat/chat-overview",
       "official_docs": [
-        "https://code.visualstudio.com/docs/chat/chat-overview"
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
       ],
       "source_kind": "official vendor documentation",
-      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named surface.",
+      "verification": "Confirmed in the built-in chat tools reference; tool invocation is harness-dependent.",
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
       "availability_notes": "Requires supported context provider."
@@ -51658,6 +51559,3036 @@
       "version": "2026-12-08",
       "checked_at": "2026-12-08",
       "availability_notes": "Local harness is deprecated; prefer Skills for new reusable workflows."
+    },
+    {
+      "id": "curated-2685",
+      "command": "/ask [QUESTION]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Ask a quick side question without adding it to conversation history.",
+      "description_ar": "يطرح سؤالاً جانبياً سريعاً من دون إضافته إلى سجل المحادثة.",
+      "detail_en": "",
+      "category": "Side questions",
+      "requires": "Alias: /btw.",
+      "flags": [],
+      "example": "/ask [QUESTION]",
+      "examples": [
+        "/ask [QUESTION]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /btw."
+    },
+    {
+      "id": "curated-2686",
+      "command": "/allow-all [on|off|show]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Enable all permissions; this is an alias for /permissions allow-all.",
+      "description_ar": "يفعل جميع الصلاحيات؛ وهو اسم بديل عن /permissions allow-all.",
+      "detail_en": "",
+      "category": "Permissions",
+      "requires": "Alias: /yolo. Broad permissions carry security risk.",
+      "flags": [],
+      "example": "/allow-all [on|off|show]",
+      "examples": [
+        "/allow-all [on|off|show]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /yolo. Broad permissions carry security risk."
+    },
+    {
+      "id": "curated-2687",
+      "command": "/autopilot [OBJECTIVE]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Start or refocus autopilot mode, optionally with an explicit objective.",
+      "description_ar": "يبدأ وضع القيادة الذاتية أو يعيد توجيهه مع إمكانية تحديد هدف.",
+      "detail_en": "",
+      "category": "Execution modes",
+      "requires": "Alias: /goal. Can accept an AI-credit cap.",
+      "flags": [],
+      "example": "/autopilot [OBJECTIVE]",
+      "examples": [
+        "/autopilot [OBJECTIVE]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /goal. Can accept an AI-credit cap."
+    },
+    {
+      "id": "curated-2688",
+      "command": "/clikit [COMPONENT]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Preview CLI business components such as quota information.",
+      "description_ar": "يعرض معاينة لمكونات واجهة CLI مثل معلومات الحصة.",
+      "detail_en": "",
+      "category": "Interface",
+      "requires": "Component availability depends on CLI release.",
+      "flags": [],
+      "example": "/clikit [COMPONENT]",
+      "examples": [
+        "/clikit [COMPONENT]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Component availability depends on CLI release."
+    },
+    {
+      "id": "curated-2689",
+      "command": "/downgrade VERSION",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Download and restart into a specified CLI version.",
+      "description_ar": "ينزل إصداراً معيناً من CLI ويعيد تشغيله.",
+      "detail_en": "",
+      "category": "Version management",
+      "requires": "Available for team accounts.",
+      "flags": [],
+      "example": "/downgrade VERSION",
+      "examples": [
+        "/downgrade VERSION"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Available for team accounts."
+    },
+    {
+      "id": "curated-2690",
+      "command": "/experimental [on|off|show]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Toggle, set, or display experimental features.",
+      "description_ar": "يفعل الميزات التجريبية أو يعطلها أو يعرض حالتها.",
+      "detail_en": "",
+      "category": "Experimental",
+      "requires": "Experimental commands may change or be removed.",
+      "flags": [],
+      "example": "/experimental [on|off|show]",
+      "examples": [
+        "/experimental [on|off|show]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Experimental commands may change or be removed."
+    },
+    {
+      "id": "curated-2691",
+      "command": "/extensions [manage|mode]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Manage CLI extensions.",
+      "description_ar": "يدير إضافات CLI.",
+      "detail_en": "",
+      "category": "Extensions",
+      "requires": "Experimental feature; /extension is an alias.",
+      "flags": [],
+      "example": "/extensions [manage|mode]",
+      "examples": [
+        "/extensions [manage|mode]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Experimental feature; /extension is an alias."
+    },
+    {
+      "id": "curated-2692",
+      "command": "/feedback",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Submit feedback about the CLI.",
+      "description_ar": "يرسل ملاحظات حول CLI.",
+      "detail_en": "",
+      "category": "Feedback",
+      "requires": "May offer a diagnostics-with-logs route; inspect logs before sharing.",
+      "flags": [],
+      "example": "/feedback",
+      "examples": [
+        "/feedback"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "May offer a diagnostics-with-logs route; inspect logs before sharing."
+    },
+    {
+      "id": "curated-2693",
+      "command": "/fleet [PROMPT]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Enable parallel subagent execution for parts of a task.",
+      "description_ar": "يفعل تنفيذ أجزاء المهمة بالتوازي عبر وكلاء فرعيين.",
+      "detail_en": "",
+      "category": "Agents",
+      "requires": "Subagent limits depend on plan and configuration.",
+      "flags": [],
+      "example": "/fleet [PROMPT]",
+      "examples": [
+        "/fleet [PROMPT]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Subagent limits depend on plan and configuration."
+    },
+    {
+      "id": "curated-2694",
+      "command": "/help",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Display help for interactive commands.",
+      "description_ar": "يعرض مساعدة الأوامر التفاعلية.",
+      "detail_en": "",
+      "category": "Help",
+      "requires": "Can be used to discover locally available commands.",
+      "flags": [],
+      "example": "/help",
+      "examples": [
+        "/help"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Can be used to discover locally available commands."
+    },
+    {
+      "id": "curated-2695",
+      "command": "/ide",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Connect the CLI to a supported IDE workspace.",
+      "description_ar": "يربط CLI بمساحة عمل في بيئة تطوير مدعومة.",
+      "detail_en": "",
+      "category": "IDE integration",
+      "requires": "Requires a supported IDE integration.",
+      "flags": [],
+      "example": "/ide",
+      "examples": [
+        "/ide"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Requires a supported IDE integration."
+    },
+    {
+      "id": "curated-2696",
+      "command": "/instructions",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "View and toggle custom instruction files.",
+      "description_ar": "يعرض ملفات التعليمات المخصصة ويسمح بتفعيلها أو تعطيلها.",
+      "detail_en": "",
+      "category": "Instructions",
+      "requires": "File availability depends on repository configuration.",
+      "flags": [],
+      "example": "/instructions",
+      "examples": [
+        "/instructions"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "File availability depends on repository configuration."
+    },
+    {
+      "id": "curated-2697",
+      "command": "/keep-alive [on|off|busy|DURATION]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Prevent the machine from sleeping for a session, while busy, or for a set duration.",
+      "description_ar": "يمنع الجهاز من الدخول في وضع السكون أثناء الجلسة أو العمل أو لمدة محددة.",
+      "detail_en": "",
+      "category": "Session environment",
+      "requires": "Alias: /caffeinate. OS behavior may vary.",
+      "flags": [],
+      "example": "/keep-alive [on|off|busy|DURATION]",
+      "examples": [
+        "/keep-alive [on|off|busy|DURATION]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /caffeinate. OS behavior may vary."
+    },
+    {
+      "id": "curated-2698",
+      "command": "/limits",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Open the response limits dialog.",
+      "description_ar": "يفتح نافذة حدود الاستجابة.",
+      "detail_en": "",
+      "category": "Usage limits",
+      "requires": "Details depend on account and plan.",
+      "flags": [],
+      "example": "/limits",
+      "examples": [
+        "/limits"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Details depend on account and plan."
+    },
+    {
+      "id": "curated-2699",
+      "command": "/limits set max-ai-credits VALUE",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Set a soft maximum AI-credit limit for an individual response.",
+      "description_ar": "يحدد سقفاً مرناً لاستهلاك أرصدة الذكاء الاصطناعي للاستجابة الواحدة.",
+      "detail_en": "",
+      "category": "Usage limits",
+      "requires": "The limit resets for each user message.",
+      "flags": [],
+      "example": "/limits set max-ai-credits VALUE",
+      "examples": [
+        "/limits set max-ai-credits VALUE"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "The limit resets for each user message."
+    },
+    {
+      "id": "curated-2700",
+      "command": "/limits unset [max-ai-credits|all]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Remove a response limit or all response limits.",
+      "description_ar": "يزيل حداً معيناً للاستجابة أو جميع الحدود.",
+      "detail_en": "",
+      "category": "Usage limits",
+      "requires": "Use only the supported limit names.",
+      "flags": [],
+      "example": "/limits unset [max-ai-credits|all]",
+      "examples": [
+        "/limits unset [max-ai-credits|all]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Use only the supported limit names."
+    },
+    {
+      "id": "curated-2701",
+      "command": "/list-dirs",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Display directories currently allowed for file access.",
+      "description_ar": "يعرض المجلدات المسموح للجلسة بالوصول إليها.",
+      "detail_en": "",
+      "category": "Security & context",
+      "requires": "Does not itself grant new access.",
+      "flags": [],
+      "example": "/list-dirs",
+      "examples": [
+        "/list-dirs"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Does not itself grant new access."
+    },
+    {
+      "id": "curated-2702",
+      "command": "/login",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Sign in to GitHub Copilot.",
+      "description_ar": "يسجل الدخول إلى GitHub Copilot.",
+      "detail_en": "",
+      "category": "Authentication",
+      "requires": "Authentication flow depends on environment.",
+      "flags": [],
+      "example": "/login",
+      "examples": [
+        "/login"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Authentication flow depends on environment."
+    },
+    {
+      "id": "curated-2703",
+      "command": "/logout",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Sign out of GitHub Copilot.",
+      "description_ar": "يسجل الخروج من GitHub Copilot.",
+      "detail_en": "",
+      "category": "Authentication",
+      "requires": "Check whether other local sessions rely on this login.",
+      "flags": [],
+      "example": "/logout",
+      "examples": [
+        "/logout"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Check whether other local sessions rely on this login."
+    },
+    {
+      "id": "curated-2704",
+      "command": "/lsp [show|test|reload|logs|help] [SERVER-NAME]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Manage language-server configuration and inspect live LSP logs.",
+      "description_ar": "يدير إعدادات خادم اللغة ويعرض سجلات LSP المباشرة.",
+      "detail_en": "",
+      "category": "Language servers",
+      "requires": "Subcommands and server names depend on configuration.",
+      "flags": [],
+      "example": "/lsp [show|test|reload|logs|help] [SERVER-NAME]",
+      "examples": [
+        "/lsp [show|test|reload|logs|help] [SERVER-NAME]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Subcommands and server names depend on configuration."
+    },
+    {
+      "id": "curated-2705",
+      "command": "/mcp [config|list|show|add|edit|delete|disable|enable|auth|reload|search] [SERVER-NAME]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Manage MCP server configuration and status.",
+      "description_ar": "يدير إعدادات خوادم MCP وحالتها.",
+      "detail_en": "",
+      "category": "Integrations",
+      "requires": "Some mutations are blocked while an agent turn is running.",
+      "flags": [],
+      "example": "/mcp [config|list|show|add|edit|delete|disable|enable|auth|reload|search] [SERVER-NAME]",
+      "examples": [
+        "/mcp [config|list|show|add|edit|delete|disable|enable|auth|reload|search] [SERVER-NAME]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Some mutations are blocked while an agent turn is running."
+    },
+    {
+      "id": "curated-2706",
+      "command": "/model [--session|--global|--repo|--local] [MODEL|auto TIER]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Choose a model or configure the default model at the session, repository, or global scope.",
+      "description_ar": "يختار نموذجاً أو يحدد النموذج الافتراضي على مستوى الجلسة أو المستودع أو الحساب.",
+      "detail_en": "",
+      "category": "Model selection",
+      "requires": "Model availability varies by plan and organization policy.",
+      "flags": [],
+      "example": "/model [--session|--global|--repo|--local] [MODEL|auto TIER]",
+      "examples": [
+        "/model [--session|--global|--repo|--local] [MODEL|auto TIER]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Model availability varies by plan and organization policy."
+    },
+    {
+      "id": "curated-2707",
+      "command": "/permissions [default|assisted|allow-all|show]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Switch permission modes or display the current mode.",
+      "description_ar": "يبدل أوضاع الصلاحيات أو يعرض الوضع الحالي.",
+      "detail_en": "",
+      "category": "Permissions",
+      "requires": "Use allow-all only when the expanded permissions are understood.",
+      "flags": [],
+      "example": "/permissions [default|assisted|allow-all|show]",
+      "examples": [
+        "/permissions [default|assisted|allow-all|show]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Use allow-all only when the expanded permissions are understood."
+    },
+    {
+      "id": "curated-2708",
+      "command": "/plugin",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Open the plugins dashboard and manage installed plugins.",
+      "description_ar": "يفتح لوحة الإضافات لإدارة الإضافات المثبتة.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Use /mcp for MCP servers and /skills for skills.",
+      "flags": [],
+      "example": "/plugin",
+      "examples": [
+        "/plugin"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Use /mcp for MCP servers and /skills for skills."
+    },
+    {
+      "id": "curated-2709",
+      "command": "/plugin install SOURCE",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Install a plugin from a marketplace, repository, git URL, or local path.",
+      "description_ar": "يثبت إضافة من سوق أو مستودع أو رابط Git أو مسار محلي.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Review the plugin's provenance and permissions.",
+      "flags": [],
+      "example": "/plugin install SOURCE",
+      "examples": [
+        "/plugin install SOURCE"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Review the plugin's provenance and permissions."
+    },
+    {
+      "id": "curated-2710",
+      "command": "/plugin update PLUGIN[@MARKETPLACE]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Update an installed plugin.",
+      "description_ar": "يحدث إضافة مثبتة.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Review changes to the plugin before enabling it.",
+      "flags": [],
+      "example": "/plugin update PLUGIN[@MARKETPLACE]",
+      "examples": [
+        "/plugin update PLUGIN[@MARKETPLACE]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Review changes to the plugin before enabling it."
+    },
+    {
+      "id": "curated-2711",
+      "command": "/plugin uninstall PLUGIN[@MARKETPLACE]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Uninstall an installed plugin.",
+      "description_ar": "يلغي تثبيت إضافة.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Aliases: remove, rm.",
+      "flags": [],
+      "example": "/plugin uninstall PLUGIN[@MARKETPLACE]",
+      "examples": [
+        "/plugin uninstall PLUGIN[@MARKETPLACE]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Aliases: remove, rm."
+    },
+    {
+      "id": "curated-2712",
+      "command": "/plugin list",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "List installed plugins.",
+      "description_ar": "يعرض الإضافات المثبتة.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Alias: ls.",
+      "flags": [],
+      "example": "/plugin list",
+      "examples": [
+        "/plugin list"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: ls."
+    },
+    {
+      "id": "curated-2713",
+      "command": "/plugin marketplace add SOURCE",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Register a plugin marketplace.",
+      "description_ar": "يسجل سوقاً للإضافات.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Trust the marketplace source before installing content.",
+      "flags": [],
+      "example": "/plugin marketplace add SOURCE",
+      "examples": [
+        "/plugin marketplace add SOURCE"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Trust the marketplace source before installing content."
+    },
+    {
+      "id": "curated-2714",
+      "command": "/plugin marketplace remove NAME",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Remove a registered plugin marketplace.",
+      "description_ar": "يزيل سوق إضافات مسجلاً.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Does not necessarily remove plugins already installed from it.",
+      "flags": [],
+      "example": "/plugin marketplace remove NAME",
+      "examples": [
+        "/plugin marketplace remove NAME"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Does not necessarily remove plugins already installed from it."
+    },
+    {
+      "id": "curated-2715",
+      "command": "/plugin marketplace list",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "List registered plugin marketplaces.",
+      "description_ar": "يعرض أسواق الإضافات المسجلة.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "—",
+      "flags": [],
+      "example": "/plugin marketplace list",
+      "examples": [
+        "/plugin marketplace list"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "—"
+    },
+    {
+      "id": "curated-2716",
+      "command": "/plugin marketplace browse NAME",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Browse the plugins in a marketplace.",
+      "description_ar": "يتصفح إضافات سوق محدد.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "—",
+      "flags": [],
+      "example": "/plugin marketplace browse NAME",
+      "examples": [
+        "/plugin marketplace browse NAME"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "—"
+    },
+    {
+      "id": "curated-2717",
+      "command": "/plugin marketplace update [NAME]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Refresh a marketplace catalog.",
+      "description_ar": "يحدث فهرس سوق الإضافات.",
+      "detail_en": "",
+      "category": "Plugins",
+      "requires": "Alias: refresh.",
+      "flags": [],
+      "example": "/plugin marketplace update [NAME]",
+      "examples": [
+        "/plugin marketplace update [NAME]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: refresh."
+    },
+    {
+      "id": "curated-2718",
+      "command": "/pr [view|create|fix|auto|automerge]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Manage pull requests for the current branch.",
+      "description_ar": "يدير طلبات الدمج الخاصة بالفرع الحالي.",
+      "detail_en": "",
+      "category": "GitHub workflow",
+      "requires": "The automerge mode may merge changes; inspect checks and review requirements first.",
+      "flags": [],
+      "example": "/pr [view|create|fix|auto|automerge]",
+      "examples": [
+        "/pr [view|create|fix|auto|automerge]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "The automerge mode may merge changes; inspect checks and review requirements first."
+    },
+    {
+      "id": "curated-2719",
+      "command": "/refine TEXT",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Rewrite a rough prompt into a clearer prompt for review.",
+      "description_ar": "يعيد صياغة طلب أولي بصورة أوضح للمراجعة.",
+      "detail_en": "",
+      "category": "Prompt refinement",
+      "requires": "Can refine the current input box when invoked without arguments using the documented key sequence.",
+      "flags": [],
+      "example": "/refine TEXT",
+      "examples": [
+        "/refine TEXT"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Can refine the current input box when invoked without arguments using the documented key sequence."
+    },
+    {
+      "id": "curated-2720",
+      "command": "/reset-allowed-tools",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Clear session tool approvals and reset the permission mode to manual.",
+      "description_ar": "يمسح موافقات الأدوات في الجلسة ويعيد وضع الصلاحيات إلى الوضع اليدوي.",
+      "detail_en": "",
+      "category": "Permissions",
+      "requires": "Explicit startup allow/deny rules remain in effect.",
+      "flags": [],
+      "example": "/reset-allowed-tools",
+      "examples": [
+        "/reset-allowed-tools"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Explicit startup allow/deny rules remain in effect."
+    },
+    {
+      "id": "curated-2721",
+      "command": "/resume [SESSION-ID]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Switch to another session from the session picker.",
+      "description_ar": "ينتقل إلى جلسة أخرى عبر قائمة الجلسات.",
+      "detail_en": "",
+      "category": "Session management",
+      "requires": "Alias: /continue.",
+      "flags": [],
+      "example": "/resume [SESSION-ID]",
+      "examples": [
+        "/resume [SESSION-ID]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /continue."
+    },
+    {
+      "id": "curated-2722",
+      "command": "/rubber-duck [PROMPT]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Ask a second-opinion agent to critique plans, code, or tests.",
+      "description_ar": "يطلب رأياً ثانياً من وكيل لمراجعة الخطط أو الشيفرة أو الاختبارات.",
+      "detail_en": "",
+      "category": "Agents",
+      "requires": "A second opinion is not a substitute for tests.",
+      "flags": [],
+      "example": "/rubber-duck [PROMPT]",
+      "examples": [
+        "/rubber-duck [PROMPT]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "A second opinion is not a substitute for tests."
+    },
+    {
+      "id": "curated-2723",
+      "command": "/sandbox ca [create|trust|rotate|remove]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Manage the sandbox proxy certificate authority.",
+      "description_ar": "يدير سلطة شهادات وكيل العزل.",
+      "detail_en": "",
+      "category": "Security",
+      "requires": "Trusting a certificate changes OS trust settings.",
+      "flags": [],
+      "example": "/sandbox ca [create|trust|rotate|remove]",
+      "examples": [
+        "/sandbox ca [create|trust|rotate|remove]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Trusting a certificate changes OS trust settings."
+    },
+    {
+      "id": "curated-2724",
+      "command": "/search [QUERY]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Search the conversation timeline.",
+      "description_ar": "يبحث في الخط الزمني للمحادثة.",
+      "detail_en": "",
+      "category": "Search",
+      "requires": "Alias: /find.",
+      "flags": [],
+      "example": "/search [QUERY]",
+      "examples": [
+        "/search [QUERY]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /find."
+    },
+    {
+      "id": "curated-2725",
+      "command": "/settings [KEY [VALUE]]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Open settings or set, show, and unset documented setting values.",
+      "description_ar": "يفتح الإعدادات أو يحدد قيمة أو يعرضها أو يزيلها.",
+      "detail_en": "",
+      "category": "Settings",
+      "requires": "Supports repository/local scoping for repo-overridable settings.",
+      "flags": [],
+      "example": "/settings [KEY [VALUE]]",
+      "examples": [
+        "/settings [KEY [VALUE]]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Supports repository/local scoping for repo-overridable settings."
+    },
+    {
+      "id": "curated-2726",
+      "command": "/share [link|off|file|html|gist|research] [...]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Share or export the current session in supported formats.",
+      "description_ar": "يشارك الجلسة أو يصدرها بصيغ مدعومة.",
+      "detail_en": "",
+      "category": "Export",
+      "requires": "Sharing a link or creating a gist may expose conversation content.",
+      "flags": [],
+      "example": "/share [link|off|file|html|gist|research] [...]",
+      "examples": [
+        "/share [link|off|file|html|gist|research] [...]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Sharing a link or creating a gist may expose conversation content."
+    },
+    {
+      "id": "curated-2727",
+      "command": "/skills list",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "List all available skills.",
+      "description_ar": "يعرض جميع المهارات المتاحة.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "Skill discovery follows configured locations and trust rules.",
+      "flags": [],
+      "example": "/skills list",
+      "examples": [
+        "/skills list"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Skill discovery follows configured locations and trust rules."
+    },
+    {
+      "id": "curated-2728",
+      "command": "/skills info NAME",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Show details for a specific skill.",
+      "description_ar": "يعرض تفاصيل مهارة محددة.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "—",
+      "flags": [],
+      "example": "/skills info NAME",
+      "examples": [
+        "/skills info NAME"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "—"
+    },
+    {
+      "id": "curated-2729",
+      "command": "/skills add [--project] <FILE|URL|DIRECTORY>",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Add a skill from a file, URL, or directory.",
+      "description_ar": "يضيف مهارة من ملف أو رابط أو مجلد.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "Project scope and accepted source types differ by argument.",
+      "flags": [],
+      "example": "/skills add [--project] <FILE|URL|DIRECTORY>",
+      "examples": [
+        "/skills add [--project] <FILE|URL|DIRECTORY>"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Project scope and accepted source types differ by argument."
+    },
+    {
+      "id": "curated-2730",
+      "command": "/skills remove <NAME|DIRECTORY>",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Remove an installed skill or unregister a custom skill directory.",
+      "description_ar": "يزيل مهارة مثبتة أو يلغي تسجيل مجلد مهارات مخصص.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "Removing a custom directory registration does not delete files on disk.",
+      "flags": [],
+      "example": "/skills remove <NAME|DIRECTORY>",
+      "examples": [
+        "/skills remove <NAME|DIRECTORY>"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Removing a custom directory registration does not delete files on disk."
+    },
+    {
+      "id": "curated-2731",
+      "command": "/skills reload",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Reload skills from configured directories.",
+      "description_ar": "يعيد تحميل المهارات من المجلدات المحددة.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "—",
+      "flags": [],
+      "example": "/skills reload",
+      "examples": [
+        "/skills reload"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "—"
+    },
+    {
+      "id": "curated-2732",
+      "command": "/statusline",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure status-line items.",
+      "description_ar": "يضبط العناصر التي تظهر في شريط الحالة.",
+      "detail_en": "",
+      "category": "Interface",
+      "requires": "Alias: /footer.",
+      "flags": [],
+      "example": "/statusline",
+      "examples": [
+        "/statusline"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /footer."
+    },
+    {
+      "id": "curated-2733",
+      "command": "/streamer-mode [on|off]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Hide preview model names, quota details, timestamps, and update notices.",
+      "description_ar": "يخفي أسماء النماذج التجريبية وتفاصيل الحصة والطوابع الزمنية والتنبيهات.",
+      "detail_en": "",
+      "category": "Privacy",
+      "requires": "Alias: /on-air.",
+      "flags": [],
+      "example": "/streamer-mode [on|off]",
+      "examples": [
+        "/streamer-mode [on|off]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /on-air."
+    },
+    {
+      "id": "curated-2734",
+      "command": "/subagents",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure default and per-agent subagent models.",
+      "description_ar": "يضبط النماذج الافتراضية ونماذج الوكلاء الفرعيين.",
+      "detail_en": "",
+      "category": "Agents",
+      "requires": "Aliases: /agents.",
+      "flags": [],
+      "example": "/subagents",
+      "examples": [
+        "/subagents"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Aliases: /agents."
+    },
+    {
+      "id": "curated-2735",
+      "command": "/tasks",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "View and manage tasks, subagents, and shell commands.",
+      "description_ar": "يعرض المهام والوكلاء الفرعيين وأوامر الصدفة ويديرها.",
+      "detail_en": "",
+      "category": "Tasks",
+      "requires": "—",
+      "flags": [],
+      "example": "/tasks",
+      "examples": [
+        "/tasks"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "—"
+    },
+    {
+      "id": "curated-2736",
+      "command": "/terminal-setup",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure terminal multiline input support.",
+      "description_ar": "يضبط دعم إدخال الأوامر متعددة الأسطر في الطرفية.",
+      "detail_en": "",
+      "category": "Terminal",
+      "requires": "Enables supported Shift+Enter and Ctrl+Enter behavior.",
+      "flags": [],
+      "example": "/terminal-setup",
+      "examples": [
+        "/terminal-setup"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Enables supported Shift+Enter and Ctrl+Enter behavior."
+    },
+    {
+      "id": "curated-2737",
+      "command": "/theme [default|github|dim|high-contrast|colorblind]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "View or change the terminal color theme.",
+      "description_ar": "يعرض سمة ألوان الطرفية أو يغيرها.",
+      "detail_en": "",
+      "category": "Appearance",
+      "requires": "Color rendering depends on terminal capabilities.",
+      "flags": [],
+      "example": "/theme [default|github|dim|high-contrast|colorblind]",
+      "examples": [
+        "/theme [default|github|dim|high-contrast|colorblind]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Color rendering depends on terminal capabilities."
+    },
+    {
+      "id": "curated-2738",
+      "command": "/tuikit [colors|icons|select|tabbar]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Preview TUIkit interface components and tokens.",
+      "description_ar": "يعرض معاينة لمكونات TUIkit وعناصر التصميم.",
+      "detail_en": "",
+      "category": "Interface",
+      "requires": "Preview tooling; availability is version-sensitive.",
+      "flags": [],
+      "example": "/tuikit [colors|icons|select|tabbar]",
+      "examples": [
+        "/tuikit [colors|icons|select|tabbar]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Preview tooling; availability is version-sensitive."
+    },
+    {
+      "id": "curated-2739",
+      "command": "/update [stable|prerelease]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Update the CLI and optionally select the update channel.",
+      "description_ar": "يحدث CLI ويمكنه اختيار قناة التحديث.",
+      "detail_en": "",
+      "category": "Version management",
+      "requires": "Alias: /upgrade.",
+      "flags": [],
+      "example": "/update [stable|prerelease]",
+      "examples": [
+        "/update [stable|prerelease]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Alias: /upgrade."
+    },
+    {
+      "id": "curated-2740",
+      "command": "/user [show|list|switch]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Manage signed-in GitHub accounts.",
+      "description_ar": "يدير حسابات GitHub المسجلة للدخول.",
+      "detail_en": "",
+      "category": "Authentication",
+      "requires": "Switching accounts may change repository access.",
+      "flags": [],
+      "example": "/user [show|list|switch]",
+      "examples": [
+        "/user [show|list|switch]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Switching accounts may change repository access."
+    },
+    {
+      "id": "curated-2741",
+      "command": "/fleet [PROMPT]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Interactive CLI",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Enable parallel subagent execution for parts of a task.",
+      "description_ar": "يفعل تنفيذ أجزاء المهمة بالتوازي عبر وكلاء فرعيين.",
+      "detail_en": "",
+      "category": "Agents",
+      "requires": "Uses configured subagent concurrency limits.",
+      "flags": [],
+      "example": "/fleet [PROMPT]",
+      "examples": [
+        "/fleet [PROMPT]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Uses configured subagent concurrency limits."
+    },
+    {
+      "id": "curated-2742",
+      "command": "copilot",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Launch the interactive Copilot CLI interface.",
+      "description_ar": "يشغل الواجهة التفاعلية لـ Copilot CLI.",
+      "detail_en": "",
+      "category": "copilot",
+      "requires": "",
+      "flags": [],
+      "example": "copilot",
+      "examples": [
+        "copilot"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2743",
+      "command": "copilot app",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Open the GitHub Copilot app in the current directory and start a new session.",
+      "description_ar": "يفتح تطبيق GitHub Copilot في المجلد الحالي ويبدأ جلسة جديدة.",
+      "detail_en": "",
+      "category": "copilot app",
+      "requires": "",
+      "flags": [],
+      "example": "copilot app",
+      "examples": [
+        "copilot app"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2744",
+      "command": "copilot completion SHELL",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Generate shell-completion scripts for Bash, Zsh, or Fish.",
+      "description_ar": "ينشئ سكربتات الإكمال التلقائي لـ Bash أو Zsh أو Fish.",
+      "detail_en": "",
+      "category": "copilot completion",
+      "requires": "",
+      "flags": [],
+      "example": "copilot completion SHELL",
+      "examples": [
+        "copilot completion SHELL"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2745",
+      "command": "copilot config [KEY] [VALUE]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Read or change Copilot settings outside an interactive session.",
+      "description_ar": "يعرض إعدادات Copilot أو يغيرها خارج الجلسة التفاعلية.",
+      "detail_en": "",
+      "category": "copilot config",
+      "requires": "",
+      "flags": [],
+      "example": "copilot config [KEY] [VALUE]",
+      "examples": [
+        "copilot config [KEY] [VALUE]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2746",
+      "command": "copilot help [TOPIC]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Display CLI help for commands, billing, configuration, permissions, providers, and more.",
+      "description_ar": "يعرض مساعدة CLI للأوامر والفوترة والإعدادات والصلاحيات ومزودي الخدمة وغيرها.",
+      "detail_en": "",
+      "category": "copilot help",
+      "requires": "",
+      "flags": [],
+      "example": "copilot help [TOPIC]",
+      "examples": [
+        "copilot help [TOPIC]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2747",
+      "command": "copilot init",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Initialize Copilot custom instructions for the current repository.",
+      "description_ar": "ينشئ تعليمات Copilot المخصصة للمستودع الحالي.",
+      "detail_en": "",
+      "category": "copilot init",
+      "requires": "",
+      "flags": [],
+      "example": "copilot init",
+      "examples": [
+        "copilot init"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2748",
+      "command": "copilot login [OPTION]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Authenticate to Copilot using the supported OAuth or token flow.",
+      "description_ar": "يسجل الدخول إلى Copilot باستخدام تدفق OAuth أو رمز مدعوم.",
+      "detail_en": "",
+      "category": "copilot login",
+      "requires": "",
+      "flags": [],
+      "example": "copilot login [OPTION]",
+      "examples": [
+        "copilot login [OPTION]"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2749",
+      "command": "copilot mcp",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Manage MCP server configuration from the command line.",
+      "description_ar": "يدير إعدادات خوادم MCP من سطر الأوامر.",
+      "detail_en": "",
+      "category": "copilot mcp",
+      "requires": "",
+      "flags": [],
+      "example": "copilot mcp",
+      "examples": [
+        "copilot mcp"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2750",
+      "command": "copilot plugin",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Install, list, update, enable, disable, or uninstall CLI plugins.",
+      "description_ar": "يثبت إضافات CLI أو يعرضها أو يحدثها أو يفعلها أو يعطلها أو يزيلها.",
+      "detail_en": "",
+      "category": "copilot plugin",
+      "requires": "",
+      "flags": [],
+      "example": "copilot plugin",
+      "examples": [
+        "copilot plugin"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2751",
+      "command": "copilot skill",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Manage skills non-interactively from the terminal.",
+      "description_ar": "يدير المهارات من الطرفية دون فتح جلسة تفاعلية.",
+      "detail_en": "",
+      "category": "copilot skill",
+      "requires": "",
+      "flags": [],
+      "example": "copilot skill",
+      "examples": [
+        "copilot skill"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2752",
+      "command": "copilot update",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Download and install the latest CLI version.",
+      "description_ar": "ينزل أحدث إصدار من CLI ويثبته.",
+      "detail_en": "",
+      "category": "copilot update",
+      "requires": "",
+      "flags": [],
+      "example": "copilot update",
+      "examples": [
+        "copilot update"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2753",
+      "command": "copilot version",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Display the installed CLI version and check for updates.",
+      "description_ar": "يعرض إصدار CLI المثبت ويفحص التحديثات.",
+      "detail_en": "",
+      "category": "copilot version",
+      "requires": "",
+      "flags": [],
+      "example": "copilot version",
+      "examples": [
+        "copilot version"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2754",
+      "command": "copilot workflow run WORKFLOW-NAME",
+      "aliases": [],
+      "arguments": "",
+      "platform": "GitHub Copilot CLI",
+      "surface": "Terminal / CLI executable",
+      "type": "official",
+      "command_class": "cli-command",
+      "description_en": "Run an existing dynamic workflow directly without a chat prompt.",
+      "description_ar": "يشغل سير عمل ديناميكياً موجوداً دون إرسال طلب محادثة.",
+      "detail_en": "",
+      "category": "copilot workflow run",
+      "requires": "",
+      "flags": [],
+      "example": "copilot workflow run WORKFLOW-NAME",
+      "examples": [
+        "copilot workflow run WORKFLOW-NAME"
+      ],
+      "source_name": "GitHub Copilot CLI command reference",
+      "source_url": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference",
+      "official_docs": [
+        "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2755",
+      "command": "/doc",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate code documentation comments from inline chat.",
+      "description_ar": "ينشئ تعليقات توثيق الشيفرة من المحادثة المضمنة.",
+      "detail_en": "",
+      "category": "Documentation",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/doc",
+      "examples": [
+        "/doc"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2756",
+      "command": "/explain",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Explain a code block, file, or programming concept.",
+      "description_ar": "يشرح كتلة شيفرة أو ملفاً أو مفهوماً برمجياً.",
+      "detail_en": "",
+      "category": "Explanation",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/explain",
+      "examples": [
+        "/explain"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2757",
+      "command": "/fix",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Suggest fixes for code or compiler and lint errors.",
+      "description_ar": "يقترح إصلاحات للشيفرة أو أخطاء المترجم والتحليل.",
+      "detail_en": "",
+      "category": "Fixing",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/fix",
+      "examples": [
+        "/fix"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2758",
+      "command": "/tests",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate tests for selected or available methods and functions.",
+      "description_ar": "ينشئ اختبارات للدوال والطرائق المحددة أو المتاحة.",
+      "detail_en": "",
+      "category": "Testing",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/tests",
+      "examples": [
+        "/tests"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2759",
+      "command": "/setupTests",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Recommend and help configure a testing framework.",
+      "description_ar": "يوصي بإطار للاختبار ويساعد في إعداده وتهيئته.",
+      "detail_en": "",
+      "category": "Testing",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/setupTests",
+      "examples": [
+        "/setupTests"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2760",
+      "command": "/clear",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Start a new chat session in the Chat view.",
+      "description_ar": "يبدأ جلسة محادثة جديدة في نافذة Chat.",
+      "detail_en": "",
+      "category": "Session",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/clear",
+      "examples": [
+        "/clear"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2761",
+      "command": "/compact",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Summarize the conversation to reduce context usage.",
+      "description_ar": "يلخص المحادثة لتقليل استهلاك السياق.",
+      "detail_en": "",
+      "category": "Context",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/compact",
+      "examples": [
+        "/compact"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2762",
+      "command": "/fork",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Fork the current chat into an independent session with its history.",
+      "description_ar": "يفرع المحادثة الحالية إلى جلسة مستقلة مع سجلها.",
+      "detail_en": "",
+      "category": "Session",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/fork",
+      "examples": [
+        "/fork"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2763",
+      "command": "/debug",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Open the Chat Debug view to inspect logs for troubleshooting.",
+      "description_ar": "يفتح نافذة تصحيح Chat لفحص السجلات وتشخيص المشكلات.",
+      "detail_en": "",
+      "category": "Diagnostics",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/debug",
+      "examples": [
+        "/debug"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2764",
+      "command": "/troubleshoot [PROMPT]",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Analyze current chat debug logs; may target a prior session with #session.",
+      "description_ar": "يحلل سجلات تصحيح المحادثة الحالية، وقد يحدد جلسة سابقة باستخدام #session.",
+      "detail_en": "",
+      "category": "Diagnostics",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/troubleshoot [PROMPT]",
+      "examples": [
+        "/troubleshoot [PROMPT]"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2765",
+      "command": "/new",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Scaffold a new VS Code workspace or file from a natural-language description.",
+      "description_ar": "ينشئ هيكل مساحة عمل أو ملف جديد في VS Code انطلاقاً من وصف بلغة طبيعية.",
+      "detail_en": "",
+      "category": "Project creation",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/new",
+      "examples": [
+        "/new"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2766",
+      "command": "/newNotebook",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Create a Jupyter notebook based on the requested requirements.",
+      "description_ar": "ينشئ دفتر Jupyter وفق المتطلبات المحددة.",
+      "detail_en": "",
+      "category": "Python & notebooks",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/newNotebook",
+      "examples": [
+        "/newNotebook"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2767",
+      "command": "/init",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate or update workspace instructions such as copilot-instructions.md or AGENTS.md.",
+      "description_ar": "ينشئ تعليمات مساحة العمل أو يحدثها مثل copilot-instructions.md أو AGENTS.md.",
+      "detail_en": "",
+      "category": "Instructions",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/init",
+      "examples": [
+        "/init"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2768",
+      "command": "/search",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate a search query for the Search view.",
+      "description_ar": "ينشئ استعلام بحث لواجهة Search.",
+      "detail_en": "",
+      "category": "Search",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/search",
+      "examples": [
+        "/search"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2769",
+      "command": "/startDebugging",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate launch.json and start a debugging session from Chat.",
+      "description_ar": "ينشئ launch.json ويبدأ جلسة تصحيح من نافذة Chat.",
+      "detail_en": "",
+      "category": "Debugging",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/startDebugging",
+      "examples": [
+        "/startDebugging"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2770",
+      "command": "/agents",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure custom agents.",
+      "description_ar": "يضبط الوكلاء المخصصين.",
+      "detail_en": "",
+      "category": "Agents",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/agents",
+      "examples": [
+        "/agents"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2771",
+      "command": "/hooks",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure hooks.",
+      "description_ar": "يضبط الخطافات البرمجية Hooks.",
+      "detail_en": "",
+      "category": "Hooks",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/hooks",
+      "examples": [
+        "/hooks"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2772",
+      "command": "/instructions",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure custom instructions.",
+      "description_ar": "يضبط التعليمات المخصصة.",
+      "detail_en": "",
+      "category": "Instructions",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/instructions",
+      "examples": [
+        "/instructions"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2773",
+      "command": "/prompts",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure reusable prompt files.",
+      "description_ar": "يضبط ملفات البرومبت القابلة لإعادة الاستخدام.",
+      "detail_en": "",
+      "category": "Prompt files",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/prompts",
+      "examples": [
+        "/prompts"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2774",
+      "command": "/skills",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Configure agent skills.",
+      "description_ar": "يضبط مهارات الوكلاء.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/skills",
+      "examples": [
+        "/skills"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2775",
+      "command": "/create-prompt",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate a reusable prompt file with AI assistance in Agent mode.",
+      "description_ar": "ينشئ ملف برومبت قابلاً لإعادة الاستخدام بمساعدة الذكاء الاصطناعي في وضع Agent.",
+      "detail_en": "",
+      "category": "Prompt files",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/create-prompt",
+      "examples": [
+        "/create-prompt"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2776",
+      "command": "/create-instruction",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate an instruction file with AI assistance in Agent mode.",
+      "description_ar": "ينشئ ملف تعليمات بمساعدة الذكاء الاصطناعي في وضع Agent.",
+      "detail_en": "",
+      "category": "Instructions",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/create-instruction",
+      "examples": [
+        "/create-instruction"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2777",
+      "command": "/create-skill",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate an agent skill with AI assistance in Agent mode.",
+      "description_ar": "ينشئ مهارة لوكيل بمساعدة الذكاء الاصطناعي في وضع Agent.",
+      "detail_en": "",
+      "category": "Skills",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/create-skill",
+      "examples": [
+        "/create-skill"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2778",
+      "command": "/create-agent",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate a custom agent definition with AI assistance in Agent mode.",
+      "description_ar": "ينشئ تعريف وكيل مخصص بمساعدة الذكاء الاصطناعي في وضع Agent.",
+      "detail_en": "",
+      "category": "Agents",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/create-agent",
+      "examples": [
+        "/create-agent"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2779",
+      "command": "/create-hook",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Generate a hook configuration with AI assistance in Agent mode.",
+      "description_ar": "ينشئ إعداد Hook بمساعدة الذكاء الاصطناعي في وضع Agent.",
+      "detail_en": "",
+      "category": "Hooks",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/create-hook",
+      "examples": [
+        "/create-hook"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2780",
+      "command": "/autoApprove",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Enable global auto-approval of tool calls after the warning dialog.",
+      "description_ar": "يفعل الموافقة التلقائية العامة على استدعاءات الأدوات بعد نافذة التحذير.",
+      "detail_en": "",
+      "category": "Permissions",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/autoApprove",
+      "examples": [
+        "/autoApprove"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2781",
+      "command": "/disableAutoApprove",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Disable global auto-approval of tool calls.",
+      "description_ar": "يعطل الموافقة التلقائية العامة على استدعاءات الأدوات.",
+      "detail_en": "",
+      "category": "Permissions",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/disableAutoApprove",
+      "examples": [
+        "/disableAutoApprove"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2782",
+      "command": "/<skill name>",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Invoke a skill by its name in chat.",
+      "description_ar": "يشغل مهارة باسمها داخل المحادثة.",
+      "detail_en": "",
+      "category": "Skill invocation",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/<skill name>",
+      "examples": [
+        "/<skill name>"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2783",
+      "command": "/<prompt name>",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat",
+      "type": "official",
+      "command_class": "slash-command",
+      "description_en": "Invoke a reusable prompt by its name in chat.",
+      "description_ar": "يشغل برومبت قابلاً لإعادة الاستخدام باسمه داخل المحادثة.",
+      "detail_en": "",
+      "category": "Prompt invocation",
+      "requires": "Availability depends on the VS Code version, selected agent harness, and configured extension features.",
+      "flags": [],
+      "example": "/<prompt name>",
+      "examples": [
+        "/<prompt name>"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": "Availability depends on the VS Code version, selected agent harness, and configured extension features."
+    },
+    {
+      "id": "curated-2784",
+      "command": "#<file|folder|symbol>",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat context syntax",
+      "type": "official",
+      "command_class": "input-syntax",
+      "description_en": "Reference a file, folder, or symbol in the chat prompt to attach it as context.",
+      "description_ar": "يشير إلى ملف أو مجلد أو رمز داخل الطلب لإضافته إلى سياق المحادثة.",
+      "detail_en": "",
+      "category": "Context",
+      "requires": "",
+      "flags": [],
+      "example": "#<file|folder|symbol>",
+      "examples": [
+        "#<file|folder|symbol>"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
+    },
+    {
+      "id": "curated-2785",
+      "command": "#<chat-tool>",
+      "aliases": [],
+      "arguments": "",
+      "platform": "Visual Studio Code",
+      "surface": "VS Code Chat context syntax",
+      "type": "official",
+      "command_class": "input-syntax",
+      "description_en": "Reference a chat tool or context provider using a # mention.",
+      "description_ar": "يشير إلى أداة محادثة أو موفر سياق باستخدام إشارة تبدأ بالرمز #.",
+      "detail_en": "",
+      "category": "Context",
+      "requires": "",
+      "flags": [],
+      "example": "#<chat-tool>",
+      "examples": [
+        "#<chat-tool>"
+      ],
+      "source_name": "AI features in VS Code cheat sheet",
+      "source_url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+      "official_docs": [
+        "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet"
+      ],
+      "source_kind": "official vendor documentation",
+      "verification": "Confirmed against vendor documentation checked 2026-12-08; availability is specific to the named product surface.",
+      "version": "2026-12-08",
+      "checked_at": "2026-12-08",
+      "availability_notes": ""
     }
   ]
 }
