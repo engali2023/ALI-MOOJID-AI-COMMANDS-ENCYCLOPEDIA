@@ -7,18 +7,18 @@
     "gpt_slash_prompts": 988,
     "custom_ai_slash_prompts": 763,
     "slash_command_atlas": 547,
-    "raw_imported": 2599,
-    "unique_command_tokens": 1806,
-    "repeated_token_occurrences": 793,
+    "raw_imported": 2621,
+    "unique_command_tokens": 1810,
+    "repeated_token_occurrences": 811,
     "prompt_almanac_dictionary_declared": 87,
     "prompt_almanac_imported": 87,
     "prompt_templates": 24,
     "prompt_terms": 347,
-    "official_vendor_entries": 737,
+    "official_vendor_entries": 759,
     "gemini_cli_official": 107,
     "copilot_app_official": 49,
     "codex_desktop_official": 15,
-    "codex_tui_official": 42,
+    "codex_tui_official": 64,
     "codex_cli_official": 25
   },
   "sources": [
@@ -84,6 +84,13 @@
       "url": "https://learn.chatgpt.com/docs/developer-commands",
       "kind": "Official Codex TUI slash commands and CLI subcommands",
       "status": "Curated from OpenAI-maintained developer command reference; checked 2026-12-08"
+    },
+    {
+      "name": "OpenAI Codex CLI slash command implementation",
+      "count": 64,
+      "url": "https://github.com/openai/codex/blob/main/codex-rs/tui/src/slash_command.rs",
+      "kind": "OpenAI-maintained source code enumerating Codex TUI slash commands",
+      "status": "Cross-checked with the Codex developer command reference; debug/build-gated commands marked"
     }
   ],
   "limitations": [
