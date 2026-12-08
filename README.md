@@ -2,68 +2,90 @@
 
 **فكرة المهندس علي موجد عباس**
 
-A bilingual, provenance-preserving reference for AI product commands, terminal commands, community shortcuts, prompt vocabulary and reusable prompt templates.
+A bilingual, provenance-preserving encyclopedia of AI product commands, CLI commands and flags, input syntax, keyboard shortcuts, UI actions, community macros, prompt vocabulary and reusable prompt templates.
 
-## Project files
+> **Important:** A slash-prefixed string is not automatically a built-in command. Every entry must be read in the context of its named product, surface, evidence level, version and prerequisites.
 
-- [Main interface](./index.html)
-- [Structured catalog](./data/entries.json)
-- [Sources and methodology](./data/sources.json)
-- [Taxonomy](./docs/TAXONOMY.md)
-- [Quality policy and roadmap](./docs/QUALITY-AND-ROADMAP.md)
-- [Python validator](./scripts/validate_catalog.py)
+## Live encyclopedia
+
+- **Main interface:** [Open the encyclopedia](./index.html)
+- **Structured catalog:** [data/entries.json](./data/entries.json)
+- **Source registry and computed statistics:** [data/sources.json](./data/sources.json)
+- **Taxonomy:** [docs/TAXONOMY.md](./docs/TAXONOMY.md)
+- **Data dictionary:** [docs/DATA-DICTIONARY.md](./docs/DATA-DICTIONARY.md)
+- **Platform coverage:** [docs/PLATFORM-COVERAGE.md](./docs/PLATFORM-COVERAGE.md)
+- **Quality policy and roadmap:** [docs/QUALITY-AND-ROADMAP.md](./docs/QUALITY-AND-ROADMAP.md)
+- **Contribution guide:** [docs/CONTRIBUTING.md](./docs/CONTRIBUTING.md)
+- **Release checklist:** [docs/RELEASE-CHECKLIST.md](./docs/RELEASE-CHECKLIST.md)
+- **Python validator:** [scripts/validate_catalog.py](./scripts/validate_catalog.py)
 
 Repository: https://github.com/engali2023/ALI-MOOJID-AI-COMMANDS-ENCYCLOPEDIA
 
-## Snapshot — 2026-12-08
+## Catalog snapshot — 2026-12-08
 
-| Measure | Count |
+| Measure | Records |
 |---|---:|
-| Total records | 2621 |
-| Case-insensitive distinct command strings | 1810 |
-| Vendor-documented records with direct vendor evidence | 698 |
+| Total catalog records | 2,913 |
+| Case-insensitive distinct command strings | 1,972 |
+| Repeated string occurrences beyond first | 941 |
+| Vendor-documented entries | 987 |
 | Unverified native-command claims | 125 |
-| Community shortcut records | 1417 |
+| Community shortcuts and macros | 1,418 |
 | Prompt vocabulary terms | 347 |
-| Reusable copy-ready prompt templates | 24 |
+| Reusable prompt templates | 24 |
 | UI labels/actions | 3 |
-| Alias records | 7 |
+| Aliases | 9 |
+| Entries with Arabic descriptions | 2,913 / 2,913 |
+| Entries with English descriptions | 2,913 / 2,913 |
 
-### Verified product slices
+The original four reference collections contributed 2,385 records before additional vendor documentation and curated records were added: GPT Slash Prompts (988), Custom AI Slash Prompts (763), Slash Command Atlas (547), and Prompt Almanac vocabulary (87). This is an import baseline, not a count of unique capabilities.
 
-| Product / surface | Records |
+## Platform coverage
+
+| Platform / product grouping | Records |
 |---|---:|
+| ChatGPT / OpenAI (as categorized by source) | 988 |
+| ChatGPT / Claude / Universal (requires definition or skill) | 763 |
+| Claude Code | 262 |
+| OpenAI Codex | 232 |
+| GitHub Copilot | 190 |
+| GitHub Copilot CLI | 164 |
 | Google Gemini CLI | 107 |
-| GitHub Copilot app | 49 |
-| OpenAI Codex TUI | 64 |
-| OpenAI Codex CLI shell | 25 |
-| Codex desktop composer claims (unverified) | 15 |
+| Universal prompt language | 87 |
+| Visual Studio Code | 85 |
+| Universal / Cross-platform | 24 |
+| Visual Studio Code / GitHub Copilot | 11 |
 
-Counts describe records, not unique meanings or capabilities. Repeated strings may differ by product, surface, version, arguments, permissions or behavior.
+Counts are records, not unique features. A matching string may have different behavior across products or surfaces.
 
-## Classification rule
+## Classification
 
-A slash-prefixed string is not automatically a built-in command. The catalog separates vendor-documented commands, unverified claims, community macros, custom shortcuts, aliases, UI actions, prompt vocabulary and reusable prompt templates. A prompt template is natural-language content, not an executable command.
+The catalog separates:
+- **Official:** direct vendor evidence for the exact product surface.
+- **Official-claimed:** a source describes a native command, but direct vendor evidence is not attached.
+- **Community:** user-created macros, aliases or prompt conventions.
+- **Custom:** configured user/workspace shortcuts.
+- **Prompt term:** an individual instruction word or operator.
+- **Prompt template:** a reusable natural-language instruction with placeholders.
+- **UI:** a menu label or interface action.
+- **Alias:** an alternate spelling or name linked to another entry.
 
-## Data fields
+Operational form is a separate field: slash command, CLI command, CLI flag, input syntax, keyboard shortcut, UI action, community shortcut, custom command, prompt term, prompt template or alias.
 
-Entries retain identifiers, command syntax, aliases, arguments, platform, surface, type, command class, Arabic/English descriptions, category, prerequisites, examples, source links, verification notes and version information where available.
+## Data quality and reproducibility
 
-## Contribution rules
+Run the validator from the repository root:
 
-1. Name the exact product and surface.
-2. Prefer direct vendor documentation for native-command claims.
-3. Record source URL and date/version checked.
-4. Use the [taxonomy](./docs/TAXONOMY.md).
-5. Never mark a community claim as official without vendor evidence.
-6. Preserve meaningful duplicates when context differs.
-7. Provide Arabic and English descriptions where practical.
-8. Test runtime behavior before claiming it was observed.
+```bash
+python scripts/validate_catalog.py
+```
+
+The validator checks JSON parsing, unique IDs, required fields, URL validity, official evidence requirements, Arabic/English descriptions, source registry counts and computed metadata. Statistics are derived from the entries array rather than manually maintained.
+
+## Source and attribution policy
+
+Every record retains its source name and source URL. Direct vendor references are stored separately in `official_docs`. Community-derived records remain attributed to their originating collections. Respect each upstream repository's license and attribution terms; inclusion does not imply that all sources share one license.
 
 ## Scope and limitations
 
-This is an expanding reference, not a claim that every AI command ever published has been collected. No universal registry covers every commercial product, private workspace, extension, plugin, regional rollout, local configuration and community macro.
-
-Many legacy imported records still lack Arabic descriptions. The interface falls back to English for these records; a bilingual interface does not mean every record is fully translated.
-
-Respect the licenses and attribution requirements of upstream sources. Imported materials do not necessarily share one license.
+This is a versioned reference, not a claim that every command ever published has been collected. Product commands can change with version, plan, operating system, region, permissions, rollout and active extensions. Check the source and the product's live command picker before relying on a command.
