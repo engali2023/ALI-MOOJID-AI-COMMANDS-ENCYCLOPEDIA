@@ -19,15 +19,21 @@ Snapshot date: **2026-12-08**
 
 | Measure | Count |
 |---|---:|
-| Records | 2,530 |
-| Case-insensitive distinct strings | 1,773 |
-| Vendor-documented records in the current catalog | 668 |
+| Records | 2,621 |
+| Case-insensitive distinct strings | 1,810 |
+| Vendor-documented records in the current catalog | 744 |
 | Reusable prompt templates | 24 |
 | Prompt vocabulary / instruction terms | 347 |
 | Community shortcuts | 1,417 |
 | Community entries that claim native behavior but are not independently verified | 64 |
 
 Counts describe records, not necessarily unique meanings. A repeated token can refer to different products, surfaces, versions or behaviors.
+
+| Unverified Codex desktop composer claims | 15 |
+| Official Gemini CLI records | 107 |
+| Official GitHub Copilot app records | 49 |
+| Official Codex TUI records | 64 |
+| Official Codex CLI subcommands | 25 |
 
 ## Important distinction
 
