@@ -3,59 +3,68 @@
 **Project:** ALI MOOJID AI COMMANDS ENCYCLOPEDIA  
 **Owner credit:** فكرة المهندس علي موجد عباس
 
-The catalog uses two independent classification dimensions:
+The catalog separates two dimensions:
+- `type`: editorial evidence/content category.
+- `command_class`: operational form of the record.
 
-- `type`: broad editorial category used by the interface.
-- `command_class`: operational shape of the entry.
-
-Never infer that a record is official merely because its syntax starts with `/`, `@`, `!`, or resembles a CLI command.
+A prefix such as `/`, `@`, `!`, or a command-looking phrase does not establish that a product natively supports it.
 
 ## Record types
 
-| type | Meaning | Is it built in? |
+| type | Meaning | Built-in? |
 |---|---|---|
-| `official` | Supported by a direct vendor reference or a vendor-maintained command surface | Yes, for the specified product/surface/version, subject to prerequisites |
-| `official-claimed` | A community source claims native behavior, but a direct vendor source has not been attached | Unverified; do not assume |
-| `community` | Community-authored macro, prompt shortcut or convention | No, unless configured independently |
-| `prompt-term` | Single word/operator used to steer a model | Not a software command |
-| `prompt-template` | Reusable multi-part prompt with placeholders | No; copy, adapt and submit as natural language |
-| `ui` | UI label, menu item or action described by a catalog | Not necessarily an input command |
-| `alias` | Alternate spelling or synonym for another entry | Depends on the target |
+| `official` | Direct vendor documentation or vendor-maintained command implementation is attached | Yes, for the stated product/surface, subject to version and prerequisites |
+| `official-claimed` | A source claims native behavior but direct vendor evidence is missing | Unverified; do not assume |
+| `community` | Community-authored macro, shortcut, or convention | No, unless separately configured |
 | `custom` | User/workspace-defined shortcut | Only after configuration |
+| `prompt-term` | Individual word/operator that steers a model | Not a software command |
+| `prompt-template` | Reusable multi-part natural-language prompt with placeholders | Not a native feature |
+| `ui` | Menu label, UI action or control | Not necessarily text input |
+| `alias` | Alternate spelling or synonym | Depends on its canonical target |
 
-## command_class values
+## Command classes
 
-Recommended values:
-
-- `slash-command`: command entered in a product's slash-command surface.
-- `cli-command`: terminal executable or subcommand.
-- `cli-flag`: command-line option/flag.
+Use these values consistently:
+- `slash-command`: input in a product's slash-command surface.
+- `cli-command`: executable or terminal subcommand.
+- `cli-flag`: command-line option or flag.
 - `input-syntax`: special input syntax such as file inclusion or shell passthrough.
 - `keyboard-shortcut`: key combination.
 - `ui-action`: button, menu item or command-palette action.
 - `community-shortcut`: community-defined shortcut.
 - `custom-command`: user- or workspace-defined command.
-- `prompt-term`: one prompt word or instruction operator.
+- `prompt-term`: individual prompt word or operator.
 - `prompt-template`: copy-ready prompt with variables.
 - `alias`: alternate name for a canonical record.
 - `unverified-claim`: native-command claim awaiting vendor confirmation.
 
 ## Evidence levels
 
-1. **Vendor documented** — direct vendor documentation or vendor-maintained reference.
-2. **Vendor surface observed** — directly observed in the product UI/runtime, with product and version recorded.
-3. **Community documented** — a community repository or guide describes it.
-4. **Unverified claim** — a source labels it official/native without a verifiable vendor reference.
-5. **Editorial template** — original reusable instruction, not a product feature.
+1. **Vendor documented/implemented** — direct vendor documentation or vendor-maintained source.
+2. **Vendor surface observed** — directly observed in the product UI/runtime, with version and surface recorded.
+3. **Community documented** — described by a community repository or guide.
+4. **Unverified claim** — called official/native by a secondary source without a verifiable vendor reference.
+5. **Editorial template** — original reusable instruction, not a product capability.
 
-The current `verification` field carries the human-readable evidence note. A future schema revision should normalize this to a stable `verification_level` field and add `checked_at`, `product_version`, `platform_url`, and `availability_notes`.
+The current `verification` field stores a human-readable evidence note. Future schema revisions should normalize this into `verification_level`, `checked_at`, `product_version`, `platform_url`, and `availability_notes`.
+
+## Official classification gate
+
+An `official` record must have:
+- exact product and surface;
+- canonical syntax and arguments;
+- at least one direct vendor URL in `official_docs`;
+- a source/version note and known prerequisites;
+- no contradiction with the current vendor reference.
+
+If direct evidence is missing, use `official-claimed` or `community`, not `official`. A vendor command may be hidden behind a plan, feature flag, OS, region or rollout; state this where known.
 
 ## Duplicate policy
 
-Do not remove a repeated string solely because its text matches. Preserve separate records when product, surface, arguments, prerequisites, version or behavior differ. Exact lexical counts are not semantic deduplication.
+Do not remove repeated strings solely because their text matches. Preserve distinct records when product, surface, arguments, prerequisites, version or behavior differ. Exact case-insensitive counts are lexical counts, not semantic deduplication.
 
-## Minimum required fields for new entries
+## Minimum fields
 
 `id`, `command`, `platform`, `surface`, `type`, `command_class`, `description_en`, `source_name`, `source_url`, `source_kind`, `verification`, and `version`.
 
-For vendor-native commands, include at least one direct `official_docs` URL. For a community shortcut, cite the originating repository/page and state that configuration may be required. For prompt templates, include variables/placeholders and mark the record as non-native.
+Vendor-native commands also require a direct `official_docs` URL. Community entries must cite the originating page and explain whether configuration is required. Prompt templates must identify placeholders and remain explicitly non-native.
