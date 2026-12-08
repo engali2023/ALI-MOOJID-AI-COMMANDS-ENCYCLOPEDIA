@@ -2,7 +2,7 @@
   "title": "ALI MOOJID AI COMMANDS ENCYCLOPEDIA",
   "author": "فكرة المهندس علي موجد عباس",
   "generated_at": "2026-12-08",
-  "methodology": "A provenance-preserving multi-class catalog. Vendor-native commands, CLI commands, input syntax, UI actions, community macros, custom shortcuts, aliases, prompt vocabulary and reusable prompt templates are separate classes. Official status requires a vendor documentation source or a documented vendor command surface. Availability depends on product, surface, version and prerequisites. Duplicate strings are retained when context differs.",
+  "methodology": "A provenance-preserving multi-class catalog. Vendor-native commands, CLI commands, input syntax, UI actions, community macros, custom shortcuts, aliases, prompt vocabulary and reusable prompt templates are separate classes. Official status requires a vendor documentation source or a documented vendor command surface. Availability depends on product, surface, version and prerequisites. Duplicate strings are retained when context differs. Codex TUI entries are checked against OpenAI-maintained source implementation; desktop composer claims are kept unverified until directly documented for that surface.",
   "counts": {
     "gpt_slash_prompts": 988,
     "custom_ai_slash_prompts": 763,
@@ -14,12 +14,13 @@
     "prompt_almanac_imported": 87,
     "prompt_templates": 24,
     "prompt_terms": 347,
-    "official_vendor_entries": 759,
+    "official_vendor_entries": 744,
     "gemini_cli_official": 107,
     "copilot_app_official": 49,
     "codex_desktop_official": 15,
     "codex_tui_official": 64,
-    "codex_cli_official": 25
+    "codex_cli_official": 25,
+    "codex_desktop_unverified": 15
   },
   "sources": [
     {
