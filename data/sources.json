@@ -53,7 +53,7 @@
     },
     {
       "name": "Google Gemini CLI command reference",
-      "count": 105,
+      "count": 98,
       "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/reference/commands.md",
       "kind": "Official slash commands and input syntax",
       "status": "Curated from Google-maintained command reference; checked 2026-12-08"
@@ -67,7 +67,7 @@
     },
     {
       "name": "GitHub Copilot app slash commands",
-      "count": 49,
+      "count": 1,
       "url": "https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands",
       "kind": "Official GitHub Copilot app slash commands",
       "status": "Curated from GitHub documentation; checked 2026-12-08"
@@ -81,14 +81,14 @@
     },
     {
       "name": "OpenAI Codex — Developer commands",
-      "count": 189,
+      "count": 0,
       "url": "https://learn.chatgpt.com/docs/developer-commands",
       "kind": "Official Codex TUI slash commands and CLI subcommands",
       "status": "Curated from OpenAI-maintained developer command reference; checked 2026-12-08"
     },
     {
       "name": "OpenAI Codex CLI slash command implementation",
-      "count": 64,
+      "count": 22,
       "url": "https://github.com/openai/codex/blob/main/codex-rs/tui/src/slash_command.rs",
       "kind": "OpenAI-maintained source code enumerating Codex TUI slash commands",
       "status": "Cross-checked with the Codex developer command reference; debug/build-gated commands marked"
